@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoccerStyle | Thế Giới Giày Đá Bóng</title>
+    <style>
+        :root {
+            --primary-color: #e63946;
+            --dark-color: #1d3557;
+            --light-color: #f1faee;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--dark-color);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary-color); }
+        .nav-links { list-style: none; display: flex; }
+        .nav-links li { margin-left: 20px; }
+        .nav-links a { color: white; text-decoration: none; font-weight: 500; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+
+        /* Product Grid */
+        .container { padding: 2rem 5%; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover { transform: translateY(-5px); }
+        .product-img { width: 100%; height: 200px; background: #ddd; object-fit: cover; }
+        .product-info { padding: 15px; }
+        .price { color: var(--primary-color); font-weight: bold; font-size: 1.2rem; }
+        .btn-buy {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        footer { background: #333; color: white; text-align: center; padding: 2rem; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SOCCER STYLE</div>
+        <ul class="nav-links">
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="#">Sản phẩm</a></li>
+            <li><a href="#">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>BỨT TỐC TRÊN SÂN CỎ</h1>
+        <p>Những mẫu giày mới nhất từ Nike, Adidas, Puma</p>
+    </header>
+
+    <div class="container">
+        <h2 style="text-align:center; margin-bottom: 30px;">Sản Phẩm Nổi Bật</h2>
+        <div class="grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Giày" class="product-img">
+                <div class="product-info">
+                    <h3>Nike Mercurial Air</h3>
+                    <p>Cảm giác bóng tối ưu, trọng lượng siêu nhẹ.</p>
+                    <div class="price">2.500.000đ</div>
+                    <a href="#" class="btn-buy">Thêm vào giỏ</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1543353071-103f07580ddf" alt="Giày" class="product-img">
+                <div class="product-info">
+                    <h3>Adidas Predator Edge</h3>
+                    <p>Kiểm soát hoàn toàn trận đấu với vân nổi.</p>
+                    <div class="price">3.200.000đ</div>
+                    <a href="#" class="btn-buy">Thêm vào giỏ</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1511886929837-399aa992ce80" alt="Giày" class="product-img">
+                <div class="product-info">
+                    <h3>Puma Future Z</h3>
+                    <p>Độ linh hoạt tuyệt vời cho đôi chân.</p>
+                    <div class="price">1.800.000đ</div>
+                    <a href="#" class="btn-buy">Thêm vào giỏ</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 SoccerStyle Shop - Chuyên giày đá bóng chính hãng</p>
+    </footer>
+
+</body>
+</html>
